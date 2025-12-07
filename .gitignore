@@ -1,9 +1,6 @@
 # Visual Studio
 .vs/
 x64/
-*.sln
-*.vcxproj
-*.vcxproj.filters
 *.vcxproj.user
 *.suo
 *.user
